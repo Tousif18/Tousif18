@@ -94,6 +94,7 @@ The tools below reflect technologies used in my projects and learning. They are 
 ## Connect
 
 - GitHub: [@Tousif18](https://github.com/Tousif18)
+- LinkedIn: [Tousif Azim](https://www.linkedin.com/in/tousifazim/)
 - Email: [tousifw00431@gmail.com](mailto:tousifw00431@gmail.com)
 
 ---
