@@ -7,7 +7,7 @@ I build practical projects that combine data, machine learning, APIs, and automa
 - 🎓 BSc Data Science student at Guru Nanak Institute of Technology, Kolkata
 - 🔍 Interested in applied AI/ML, data science, and backend development
 - 🛠️ I learn by building, testing, documenting, and improving projects
-- 📫 Contact: [tousifazim.ds@gmail.com](mailto:tousifazim.ds@gmail.com)
+- 📫 Contact: [tousifw00431@gmail.com](mailto:tousifw00431@gmail.com)
 
 ---
 
@@ -94,7 +94,7 @@ The tools below reflect technologies used in my projects and learning. They are 
 ## Connect
 
 - GitHub: [@Tousif18](https://github.com/Tousif18)
-- Email: [tousifazim.ds@gmail.com](mailto:tousifazim.ds@gmail.com)
+- Email: [tousifw00431@gmail.com](mailto:tousifw00431@gmail.com)
 
 ---
 
