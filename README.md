@@ -1,71 +1,101 @@
-# 💫 About Me:
+# Hi, I'm Tousif Azim 👋
 
-## 👋 Hello!  
-Hi, I’m **Tousif Azim** – a BSc Data Science student passionate about turning data into real-world impact. I enjoy building projects that combine ML, AI, and Python.
+**BSc Data Science student | Interested in AI, Machine Learning & Software Engineering**
 
-- 🔭 I’m currently working on EDA pipelines, predictive models using Python, pandas, scikit-learn, and deploying them on Google Cloud.
-- 🤝 I’m looking to collaborate on Data Science, ML, and AI-driven projects that solve real-world problems.
-- 🌱 I’m currently learning advanced ML workflows, agentic AI, and production-ready model deployment.
-- 📫 Reach me at:
-  - [LinkedIn](https://www.linkedin.com/in/tousif-azim-533313279/)
-  - 📧 [Email](mailto:tousifazim.ds@gmail.com)
-- ⚡ Fun fact: I’m exploring **one new AI tool every day** (#AIStreak) and love prototyping ideas in under 24 hours!
+I build practical projects that combine data, machine learning, APIs, and automation. I’m currently strengthening my foundations in Python, ML workflows, and building reliable AI-enabled applications.
+
+- 🎓 BSc Data Science student at Guru Nanak Institute of Technology, Kolkata
+- 🔍 Interested in applied AI/ML, data science, and backend development
+- 🛠️ I learn by building, testing, documenting, and improving projects
+- 📫 Contact: [tousifazim.ds@gmail.com](mailto:tousifazim.ds@gmail.com)
 
 ---
 
-## 🌐 Socials
+## Featured projects
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/tous___if/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tousif-azim-533313279/)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/tousif_azim)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tousifazim.ds@gmail.com)
+### [AirWise — AI-powered air quality assistant](https://github.com/Tousif18/airwise)
+An application that helps users interpret outdoor air-quality information and receive household-aware guidance. It combines environmental data from Open-Meteo, deterministic AQI/decision logic, and a Gemini-powered assistant.
 
----
+- **Stack:** Python, FastAPI, Pydantic, React, Vite, Tailwind CSS, Google Gemini, Open-Meteo
+- **Engineering focus:** Separate AQI standards, data freshness states, caching, request limits, fallback behaviour, and automated tests
+- **Links:** [Live application](https://airwise-frontend-rftk1wvcx-tousif15.vercel.app/) · [API documentation](https://airwise-backend-j2g7.onrender.com/docs) · [Architecture](https://github.com/Tousif18/airwise/blob/main/docs/architecture.md)
 
-## 💻 Tech Stack
+### [PosterPilot — scheduled poster email automation](https://github.com/Tousif18/PosterPilot)
+A Python automation that checks an event sheet and emails the corresponding poster to its recipient on the day before the event.
 
-**Languages & Libraries**  
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
+- **Stack:** Python, GitHub Actions, Google Sheets, Google Drive, Gmail API, Firebase Firestore
+- **Engineering focus:** Scheduled workflows, dry-run mode, delivery history, pause controls, and duplicate-send prevention
+- **Reliability note:** The project documents the limits of exactly-once delivery when email sending and delivery-state storage cannot share a transaction.
 
-**Tools & Platforms**  
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+### [AI Task Manager — NLP and machine learning](https://github.com/Tousif18/ai-task-manager)
+A Streamlit application that classifies task descriptions and predicts task priority using machine-learning models.
 
----
+- **Stack:** Python, Pandas, NumPy, NLTK, scikit-learn, TF-IDF, Streamlit
+- **Methods explored:** Naive Bayes and SVM for classification; Random Forest for priority prediction
+- **Links:** [Live application](https://ai-task-manager-qvpipgjbmmzk5w2eqqm8jh.streamlit.app/) · [Project notebook](https://github.com/Tousif18/ai-task-manager/blob/main/AI_Task_Manager_4Week_Project.ipynb)
 
-## 📊 GitHub Stats
+### [StackIt — community Q&A web application](https://github.com/Tousif18/stackit)
+A Stack Overflow-style application where users can ask and answer questions, vote, mention other users, and receive notifications.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tousif18&theme=radical&show_icons=true&count_private=true&include_all_commits=true)<br/>
-![Streak Stats](https://nirzak-streak-stats.vercel.app/?user=Tousif18&theme=radical&hide_border=false)<br/>
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tousif18&theme=radical&hide_border=false&layout=compact)
+- **Stack:** Python, Flask, Flask-Login, SQLAlchemy, SQLite, Jinja2, Bootstrap
+- **Engineering focus:** Authentication, Q&A workflows, voting, notifications, and basic admin controls
 
 ---
 
-![Repos](https://img.shields.io/badge/Public%20Repos-10-blue)
-![Followers](https://img.shields.io/github/followers/Tousif18?label=Followers&style=social)
+## Skills & tools
 
+The tools below reflect technologies used in my projects and learning. They are not intended as a claim of expert-level proficiency.
 
+**Languages & data**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+
+**Application development**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
+
+**AI, automation & platforms**
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
 ---
 
-## ✍️ Random Dev Quote
+## Achievements
 
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+- **NEC 2025 — Basic Track:** Rank 90 among 4,000+ teams.
+- **NEC 2026 — Advanced Track:** Rank 148.
+
+*Competition names and rankings are listed as reported in my participation results.*
+
+## Certifications
+
+- Oracle AI Foundations Associate
+- NPTEL — Data Analytics with Python (IIT Roorkee)
 
 ---
 
-## 🔝 Top Contributed Repo
+## GitHub activity
 
-![Top Repos](https://github-contributor-stats.vercel.app/api?username=Tousif18&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tousif18&show_icons=true&hide_title=true&include_all_commits=true)](https://github.com/Tousif18)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tousif18&layout=compact&langs_count=8)](https://github.com/Tousif18)
+
+<sub>Language statistics describe the language mix of public repositories; they are not a measure of skill or proficiency. These cards are provided by a third-party service and may occasionally be unavailable.</sub>
 
 ---
 
-[![](https://visitcount.itsvg.in/api?id=Tousif18&icon=0&color=0)](https://visitcount.itsvg.in)
+## Connect
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+- GitHub: [@Tousif18](https://github.com/Tousif18)
+- Email: [tousifazim.ds@gmail.com](mailto:tousifazim.ds@gmail.com)
+
+---
+
+*I value clear documentation, honest project claims, and steady improvement. Feel free to explore the repositories or open a discussion about the work.*
