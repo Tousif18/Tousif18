@@ -98,8 +98,8 @@ The tools below reflect technologies used in my projects and learning. They are 
 
 ## GitHub activity
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Tousif18&show_icons=true&hide_title=true&include_all_commits=true)](https://github.com/Tousif18)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Tousif18&layout=compact&langs_count=8)](https://github.com/Tousif18)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Tousif18&show_icons=true&hide_title=true&include_all_commits=true)](https://github.com/Tousif18)
+[![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Tousif18&layout=compact&langs_count=8)](https://github.com/Tousif18)
 
 <sub>Language statistics describe the language mix of public repositories; they are not a measure of skill or proficiency. These cards are provided by a third-party service and may occasionally be unavailable.</sub>
 
